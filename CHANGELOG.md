@@ -2,6 +2,16 @@
 
 All notable changes are documented here. Format: [Keep a Changelog](https://keepachangelog.com/), versioning: [SemVer](https://semver.org/).
 
+## [0.3.1] - 2026-12-10
+
+Thanks to the first Calibra owner for the diagnostics.
+
+### Fixed
+- Calibra (and other families using these names): the hot water **Stop** temperature is adjustable, and the **hot water mode** (economy / normal / comfort) is a select that the water heater uses too.
+- The water heater shows *on* instead of *unknown* when the pump reports no hot water mode.
+- A register the cloud lists in two groups no longer creates two entities with the same id.
+- `scripts/diagnostics_to_fixture.py` reads the file as downloaded from Home Assistant.
+
 ## [0.3.0] - 2026-12-10
 
 ### Added

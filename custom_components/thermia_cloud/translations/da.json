@@ -188,7 +188,8 @@
         "state": {
           "comfort": "Komfort",
           "economy": "Sparetilstand",
-          "away": "Ude"
+          "away": "Ude",
+          "normal": "Normal"
         }
       },
       "circuit_mode": {
@@ -244,7 +245,9 @@
           "off": "Fra",
           "comfort": "Komfort",
           "economy": "Sparetilstand",
-          "away": "Ude"
+          "away": "Ude",
+          "normal": "Normal",
+          "on": "Tændt"
         }
       }
     }

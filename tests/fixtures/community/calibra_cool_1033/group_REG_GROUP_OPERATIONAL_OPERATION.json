@@ -1,0 +1,52 @@
+[
+ {
+  "falseText": null,
+  "groupId": 14,
+  "groupName": "REG_GROUP_OPERATIONAL_OPERATION",
+  "isInvisible": false,
+  "isReadOnly": false,
+  "maxValue": 5.0,
+  "minValue": 1.0,
+  "modifier": 0,
+  "presentation": "Enumeration",
+  "registerId": 115715,
+  "registerIndex": 151,
+  "registerName": "REG_OPERATIONMODE",
+  "registerValue": 3.0,
+  "step": 1.0,
+  "stringRegisterValue": null,
+  "timeStamp": "2026-12-09T13:34:30.978000",
+  "trueText": null,
+  "unit": "NotSpecified",
+  "valueNames": [
+   {
+    "confirmation": "UI_OPERATION_MODE_CHANGE_WARNING",
+    "isReadonly": false,
+    "name": "REG_VALUE_OPERATION_MODE_OFF",
+    "value": 1,
+    "visible": true
+   },
+   {
+    "confirmation": "UI_OPERATION_MODE_CHANGE_WARNING",
+    "isReadonly": false,
+    "name": "REG_VALUE_OPERATION_MODE_SERVICE",
+    "value": 2,
+    "visible": false
+   },
+   {
+    "confirmation": "UI_OPERATION_MODE_CHANGE_WARNING",
+    "isReadonly": false,
+    "name": "REG_VALUE_OPERATION_MODE_AUX_HEATER_ONLY",
+    "value": 2,
+    "visible": true
+   },
+   {
+    "confirmation": "UI_OPERATION_MODE_CHANGE_WARNING",
+    "isReadonly": false,
+    "name": "REG_VALUE_OPERATION_MODE_AUTO",
+    "value": 3,
+    "visible": true
+   }
+  ]
+ }
+]

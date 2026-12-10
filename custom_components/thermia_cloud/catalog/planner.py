@@ -337,7 +337,20 @@ def build_plan(
                 **common,  # type: ignore[arg-type]
             )
         )
-    return Plan(tuple(entities), tuple(notes))
+    return Plan(_without_duplicates(entities, notes), tuple(notes))
+
+
+def _without_duplicates(
+    entities: Sequence[EntityPlan], notes: list[PlanNote]
+) -> tuple[EntityPlan, ...]:
+    """One entity per platform and key: the cloud can list a register in two groups."""
+    unique: dict[tuple[str, str], EntityPlan] = {}
+    for plan in entities:
+        if (plan.platform, plan.key) in unique:
+            notes.append(PlanNote("duplicate_register", plan.label_key))
+        else:
+            unique[(plan.platform, plan.key)] = plan
+    return tuple(unique.values())
 
 
 def resolve_name_collisions(

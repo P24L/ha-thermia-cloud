@@ -107,6 +107,7 @@ def main(argv: list[str]) -> int:
         print(__doc__)
         return 2
     data = json.loads(Path(argv[1]).read_text(encoding="utf-8"))
+    data = data.get("data", data)  # Home Assistant's download wraps ours in "data"
     base = Path(argv[2])
     for number, installation in enumerate(data["installations"], 1):
         folder = base if number == 1 else base.with_name(f"{base.name}_{number}")

@@ -188,7 +188,8 @@
         "state": {
           "comfort": "Komfort",
           "economy": "Ekonomický",
-          "away": "Pryč"
+          "away": "Pryč",
+          "normal": "Normální"
         }
       },
       "circuit_mode": {
@@ -244,7 +245,9 @@
           "off": "Vypnuto",
           "comfort": "Komfort",
           "economy": "Ekonomický",
-          "away": "Pryč"
+          "away": "Pryč",
+          "normal": "Normální",
+          "on": "Zapnuto"
         }
       }
     }

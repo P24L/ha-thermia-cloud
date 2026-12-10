@@ -188,7 +188,8 @@
         "state": {
           "comfort": "Mugavus",
           "economy": "Säästu",
-          "away": "Eemal"
+          "away": "Eemal",
+          "normal": "Tavaline"
         }
       },
       "circuit_mode": {
@@ -244,7 +245,9 @@
           "off": "Väljas",
           "comfort": "Mugavus",
           "economy": "Säästu",
-          "away": "Eemal"
+          "away": "Eemal",
+          "normal": "Tavaline",
+          "on": "Sees"
         }
       }
     }

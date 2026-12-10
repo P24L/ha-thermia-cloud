@@ -1,0 +1,59 @@
+[
+ {
+  "falseText": null,
+  "groupId": 12,
+  "groupName": "REG_GROUP_PASSIVE_COOLING",
+  "isInvisible": false,
+  "isReadOnly": false,
+  "maxValue": 25.0,
+  "minValue": 18.0,
+  "modifier": 0,
+  "presentation": "Slider",
+  "registerId": 115719,
+  "registerIndex": 879,
+  "registerName": "REG_DESIRED_COOLING_SUPPLY",
+  "registerValue": null,
+  "step": 1.0,
+  "stringRegisterValue": null,
+  "timeStamp": null,
+  "trueText": null,
+  "unit": "DegreeCelsius",
+  "valueNames": []
+ },
+ {
+  "falseText": null,
+  "groupId": 12,
+  "groupName": "REG_GROUP_PASSIVE_COOLING",
+  "isInvisible": false,
+  "isReadOnly": false,
+  "maxValue": 1.0,
+  "minValue": 0.0,
+  "modifier": 0,
+  "presentation": "Enumeration",
+  "registerId": 116094,
+  "registerIndex": 99,
+  "registerName": "REG_PASSIVE_COOL_ENABLE_CONFIGURED",
+  "registerValue": 1.0,
+  "step": 1.0,
+  "stringRegisterValue": null,
+  "timeStamp": "2026-09-18T11:13:42.612000",
+  "trueText": null,
+  "unit": "NotSpecified",
+  "valueNames": [
+   {
+    "confirmation": null,
+    "isReadonly": false,
+    "name": "REG_VALUE_STATUS_OFF",
+    "value": 0,
+    "visible": true
+   },
+   {
+    "confirmation": null,
+    "isReadonly": false,
+    "name": "REG_VALUE_STATUS_ON",
+    "value": 1,
+    "visible": true
+   }
+  ]
+ }
+]

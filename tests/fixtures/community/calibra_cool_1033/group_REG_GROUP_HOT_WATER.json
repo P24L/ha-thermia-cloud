@@ -1,0 +1,166 @@
+[
+ {
+  "falseText": null,
+  "groupId": 23,
+  "groupName": "REG_GROUP_HOT_WATER",
+  "isInvisible": false,
+  "isReadOnly": false,
+  "maxValue": 1.0,
+  "minValue": 0.0,
+  "modifier": 0,
+  "presentation": "Enumeration",
+  "registerId": 115521,
+  "registerIndex": 1059,
+  "registerName": "REG_HOT_WATER_STATUS",
+  "registerValue": 1.0,
+  "step": 1.0,
+  "stringRegisterValue": null,
+  "timeStamp": "2026-10-27T15:13:47.536000",
+  "trueText": null,
+  "unit": "NotSpecified",
+  "valueNames": [
+   {
+    "confirmation": null,
+    "isReadonly": false,
+    "name": "REG_VALUE_STATUS_OFF",
+    "value": 0,
+    "visible": true
+   },
+   {
+    "confirmation": null,
+    "isReadonly": false,
+    "name": "REG_VALUE_STATUS_ON",
+    "value": 1,
+    "visible": true
+   }
+  ]
+ },
+ {
+  "falseText": null,
+  "groupId": 23,
+  "groupName": "REG_GROUP_HOT_WATER",
+  "isInvisible": false,
+  "isReadOnly": false,
+  "maxValue": null,
+  "minValue": null,
+  "modifier": 0,
+  "presentation": "Enumeration",
+  "registerId": 115709,
+  "registerIndex": 2273,
+  "registerName": "REG_SER_HOT_WATER_MODE",
+  "registerValue": 4.0,
+  "step": 1.0,
+  "stringRegisterValue": null,
+  "timeStamp": "2026-12-09T08:04:30.651000",
+  "trueText": null,
+  "unit": "NotSpecified",
+  "valueNames": [
+   {
+    "confirmation": "UI_OPERATION_MODE_CHANGE_WARNING",
+    "isReadonly": false,
+    "name": "REG_VALUE_MODE_LOW",
+    "value": 2,
+    "visible": false
+   },
+   {
+    "confirmation": "UI_OPERATION_MODE_CHANGE_WARNING",
+    "isReadonly": false,
+    "name": "REG_VALUE_MODE_ECONOMY",
+    "value": 3,
+    "visible": true
+   },
+   {
+    "confirmation": "UI_OPERATION_MODE_CHANGE_WARNING",
+    "isReadonly": false,
+    "name": "REG_VALUE_MODE_NORMAL",
+    "value": 4,
+    "visible": true
+   },
+   {
+    "confirmation": "UI_OPERATION_MODE_CHANGE_WARNING",
+    "isReadonly": false,
+    "name": "REG_VALUE_MODE_COMFORT",
+    "value": 5,
+    "visible": true
+   }
+  ]
+ },
+ {
+  "falseText": null,
+  "groupId": 23,
+  "groupName": "REG_GROUP_HOT_WATER",
+  "isInvisible": false,
+  "isReadOnly": false,
+  "maxValue": 55.0,
+  "minValue": 25.0,
+  "modifier": 0,
+  "presentation": "Slider",
+  "registerId": 115631,
+  "registerIndex": 1053,
+  "registerName": "REG_SER_HOT_WATER_START",
+  "registerValue": 40.0,
+  "step": 1.0,
+  "stringRegisterValue": null,
+  "timeStamp": "2026-12-09T08:12:46.579000",
+  "trueText": null,
+  "unit": "DegreeCelsius",
+  "valueNames": []
+ },
+ {
+  "falseText": null,
+  "groupId": 23,
+  "groupName": "REG_GROUP_HOT_WATER",
+  "isInvisible": false,
+  "isReadOnly": false,
+  "maxValue": 60.0,
+  "minValue": 41.0,
+  "modifier": 0,
+  "presentation": "Slider",
+  "registerId": 115626,
+  "registerIndex": 72,
+  "registerName": "REG_SER_HOT_WATER_STOP",
+  "registerValue": 50.0,
+  "step": 1.0,
+  "stringRegisterValue": null,
+  "timeStamp": "2026-12-09T08:12:46.579000",
+  "trueText": null,
+  "unit": "DegreeCelsius",
+  "valueNames": []
+ },
+ {
+  "falseText": null,
+  "groupId": 23,
+  "groupName": "REG_GROUP_HOT_WATER",
+  "isInvisible": false,
+  "isReadOnly": false,
+  "maxValue": 1.0,
+  "minValue": 0.0,
+  "modifier": 0,
+  "presentation": "Enumeration",
+  "registerId": 115537,
+  "registerIndex": 6257,
+  "registerName": "REG_HOT_WATER_BOOST",
+  "registerValue": 0.0,
+  "step": 1.0,
+  "stringRegisterValue": null,
+  "timeStamp": "2026-09-29T12:21:30.785000",
+  "trueText": null,
+  "unit": "NotSpecified",
+  "valueNames": [
+   {
+    "confirmation": null,
+    "isReadonly": false,
+    "name": "REG_VALUE_STATUS_OFF",
+    "value": 0,
+    "visible": true
+   },
+   {
+    "confirmation": null,
+    "isReadonly": false,
+    "name": "REG_VALUE_STATUS_ON",
+    "value": 1,
+    "visible": true
+   }
+  ]
+ }
+]

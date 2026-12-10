@@ -28,6 +28,7 @@ from .entity import device_identifier, register_value
 from .writer import async_write_register
 
 PARALLEL_UPDATES = 1
+STATE_ON = "on"  # shown while hot water is on and the pump reports no mode
 # Home Assistant 2026.11 renamed current_temperature / temperature_unit to native_* (the old
 # names are removed in 2027.11); the older core we still support only knows the old names.
 _NATIVE_NAMES = hasattr(WaterHeaterEntity, "native_current_temperature")
@@ -82,9 +83,9 @@ class ThermiaWaterHeater(CoordinatorEntity[ThermiaCoordinator], WaterHeaterEntit
         self._attr_name = entry.runtime_data.labels.label("hot_water", "hot_water")
         self._by_option = {option_key(n): v for v, n in mode.options} if mode else {}
         self._by_value = {v: k for k, v in self._by_option.items()}
-        self._attr_operation_list = [STATE_OFF, *self._by_option]
-        self._attr_supported_features = WaterHeaterEntityFeature.ON_OFF | (
-            WaterHeaterEntityFeature.OPERATION_MODE if mode else WaterHeaterEntityFeature(0)
+        self._attr_operation_list = [STATE_OFF, *(self._by_option or [STATE_ON])]
+        self._attr_supported_features = (
+            WaterHeaterEntityFeature.ON_OFF | WaterHeaterEntityFeature.OPERATION_MODE
         )
         self._attr_device_info = DeviceInfo(
             identifiers={device_identifier(runtime.installation.id, "main")}
@@ -121,7 +122,7 @@ class ThermiaWaterHeater(CoordinatorEntity[ThermiaCoordinator], WaterHeaterEntit
         if int(status) == 0:
             return STATE_OFF
         if self._mode is None:
-            return None
+            return STATE_ON
         mode = register_value(self.coordinator, self._mode.register_id)
         return None if mode is None else self._by_value.get(int(mode))
 
@@ -134,6 +135,9 @@ class ThermiaWaterHeater(CoordinatorEntity[ThermiaCoordinator], WaterHeaterEntit
     async def async_set_operation_mode(self, operation_mode: str) -> None:
         if operation_mode == STATE_OFF:
             await self.async_turn_off()
+            return
+        if operation_mode == STATE_ON:
+            await self.async_turn_on()
             return
         if self._mode is None or operation_mode not in self._by_option:
             return

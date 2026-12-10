@@ -25,3 +25,5 @@ Diplomat, iTec from 2024, NCP). They come from the debug files of
 were converted with `scripts/import_debug_dump.py`. They were taken with the **older** Thermia
 app/cloud (before September 2026), so they show how other families look, not what the cloud
 returns today. Thank you to the people who shared them.
+
+`tests/fixtures/community/calibra_cool_1033` is built from this integration's diagnostics, shared by a Calibra Cool owner (December 2026).

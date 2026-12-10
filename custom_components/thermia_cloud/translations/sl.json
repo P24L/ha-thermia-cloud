@@ -188,7 +188,8 @@
         "state": {
           "comfort": "Udobje",
           "economy": "Varčno",
-          "away": "Odsoten"
+          "away": "Odsoten",
+          "normal": "Običajno"
         }
       },
       "circuit_mode": {
@@ -244,7 +245,9 @@
           "off": "Izključeno",
           "comfort": "Udobje",
           "economy": "Varčno",
-          "away": "Odsoten"
+          "away": "Odsoten",
+          "normal": "Običajno",
+          "on": "Vklopljeno"
         }
       }
     }

@@ -145,6 +145,21 @@ registers:
     translation_key: hot_water_stop
     default_enabled: true
     state_dependent: true
+  # the same two settings under the names other families use (Calibra, profile 1033)
+  REG_SER_HOT_WATER_STOP:
+    kind: number
+    unit: "°C"
+    device_class: temperature
+    risk: none
+    translation_key: hot_water_stop
+    default_enabled: true
+    state_dependent: true
+  REG_SER_HOT_WATER_MODE:  # economy / normal / comfort
+    kind: select
+    risk: none
+    translation_key: hot_water_mode
+    default_enabled: true
+    state_dependent: true
   REG_SER_HOT_WATER_TOPH_INTER:  # REG_SER_* defaults to risk "service"; this one is harmless
     kind: number
     unit: d

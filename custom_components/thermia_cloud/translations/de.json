@@ -188,7 +188,8 @@
         "state": {
           "comfort": "Komfort",
           "economy": "Sparbetrieb",
-          "away": "Abwesend"
+          "away": "Abwesend",
+          "normal": "Normal"
         }
       },
       "circuit_mode": {
@@ -244,7 +245,9 @@
           "off": "Aus",
           "comfort": "Komfort",
           "economy": "Sparbetrieb",
-          "away": "Abwesend"
+          "away": "Abwesend",
+          "normal": "Normal",
+          "on": "Ein"
         }
       }
     }

@@ -1,0 +1,74 @@
+[
+ {
+  "falseText": null,
+  "groupId": 18,
+  "groupName": "REG_GROUP_ROOM_SENSOR",
+  "isInvisible": false,
+  "isReadOnly": true,
+  "maxValue": 1.0,
+  "minValue": 0.0,
+  "modifier": 0,
+  "presentation": "Enumeration",
+  "registerId": 115518,
+  "registerIndex": 122,
+  "registerName": "REG_ROOM_SENSOR_ENABLE",
+  "registerValue": 1.0,
+  "step": 1.0,
+  "stringRegisterValue": null,
+  "timeStamp": "2026-01-18T23:32:15.173000",
+  "trueText": null,
+  "unit": "NotSpecified",
+  "valueNames": [
+   {
+    "confirmation": null,
+    "isReadonly": false,
+    "name": "REG_VALUE_STATUS_OFF",
+    "value": 0,
+    "visible": true
+   },
+   {
+    "confirmation": null,
+    "isReadonly": false,
+    "name": "REG_VALUE_STATUS_ON",
+    "value": 1,
+    "visible": true
+   }
+  ]
+ },
+ {
+  "falseText": null,
+  "groupId": 18,
+  "groupName": "REG_GROUP_ROOM_SENSOR",
+  "isInvisible": false,
+  "isReadOnly": false,
+  "maxValue": 1.0,
+  "minValue": 0.0,
+  "modifier": 0,
+  "presentation": "Enumeration",
+  "registerId": 115519,
+  "registerIndex": 123,
+  "registerName": "REG_ROOM_SENSOR_ACTIVE",
+  "registerValue": 1.0,
+  "step": 1.0,
+  "stringRegisterValue": null,
+  "timeStamp": "2026-01-10T15:18:17.451000",
+  "trueText": null,
+  "unit": "NotSpecified",
+  "valueNames": [
+   {
+    "confirmation": null,
+    "isReadonly": false,
+    "name": "REG_VALUE_STATUS_OFF",
+    "value": 0,
+    "visible": true
+   },
+   {
+    "confirmation": null,
+    "isReadonly": false,
+    "name": "REG_VALUE_STATUS_ON",
+    "value": 1,
+    "visible": true
+   }
+  ]
+ }
+]

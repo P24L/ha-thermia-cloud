@@ -188,7 +188,8 @@
         "state": {
           "comfort": "Comfort",
           "economy": "Economy",
-          "away": "Away"
+          "away": "Away",
+          "normal": "Normal"
         }
       },
       "circuit_mode": {
@@ -244,7 +245,9 @@
           "off": "Off",
           "comfort": "Comfort",
           "economy": "Economy",
-          "away": "Away"
+          "away": "Away",
+          "normal": "Normal",
+          "on": "On"
         }
       }
     }

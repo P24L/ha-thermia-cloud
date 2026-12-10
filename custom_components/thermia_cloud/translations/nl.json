@@ -188,7 +188,8 @@
         "state": {
           "comfort": "Comfort",
           "economy": "Eco",
-          "away": "Afwezig"
+          "away": "Afwezig",
+          "normal": "Normaal"
         }
       },
       "circuit_mode": {
@@ -244,7 +245,9 @@
           "off": "Uit",
           "comfort": "Comfort",
           "economy": "Eco",
-          "away": "Afwezig"
+          "away": "Afwezig",
+          "normal": "Normaal",
+          "on": "Aan"
         }
       }
     }

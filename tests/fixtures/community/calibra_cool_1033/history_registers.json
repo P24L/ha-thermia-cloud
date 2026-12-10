@@ -1,0 +1,110 @@
+{
+ "installationId": 0,
+ "registers": [
+  {
+   "disabledRegisterValue": null,
+   "exclusiveVisibilityCondition": "{REG_HEATUMP_MODEL} <> 120",
+   "registerId": 5,
+   "registerName": "REG_SUPPLY_LINE",
+   "registerVisibilityCondition": null
+  },
+  {
+   "disabledRegisterValue": 200,
+   "exclusiveVisibilityCondition": null,
+   "registerId": 8,
+   "registerName": "REG_BRINE_OUT",
+   "registerVisibilityCondition": null
+  },
+  {
+   "disabledRegisterValue": 200,
+   "exclusiveVisibilityCondition": null,
+   "registerId": 9,
+   "registerName": "REG_BRINE_IN",
+   "registerVisibilityCondition": null
+  },
+  {
+   "disabledRegisterValue": 200,
+   "exclusiveVisibilityCondition": null,
+   "registerId": 2000,
+   "registerName": "REG_OUTDOOR_TEMPERATURE",
+   "registerVisibilityCondition": null
+  },
+  {
+   "disabledRegisterValue": null,
+   "exclusiveVisibilityCondition": null,
+   "registerId": 2002,
+   "registerName": "REG_OPER_DATA_RETURN",
+   "registerVisibilityCondition": null
+  },
+  {
+   "disabledRegisterValue": 200,
+   "exclusiveVisibilityCondition": null,
+   "registerId": 2003,
+   "registerName": "REG_HOT_WATER_TEMPERATURE",
+   "registerVisibilityCondition": null
+  },
+  {
+   "disabledRegisterValue": 200,
+   "exclusiveVisibilityCondition": null,
+   "registerId": 2060,
+   "registerName": "REG_INDOOR_TEMPERATURE",
+   "registerVisibilityCondition": null
+  },
+  {
+   "disabledRegisterValue": 200,
+   "exclusiveVisibilityCondition": null,
+   "registerId": 2122,
+   "registerName": "REG_DESIRED_SYS_SUPPLY_LINE_TEMP",
+   "registerVisibilityCondition": "{REG_DESIRED_SYS_SUPPLY_LINE_TEMP} >= 0"
+  },
+  {
+   "disabledRegisterValue": 0,
+   "exclusiveVisibilityCondition": null,
+   "registerId": 2160,
+   "registerName": "REG_OPER_TIME_COMPRESSOR",
+   "registerVisibilityCondition": "({REG_OPER_TIME_COMPRESSOR} > 0)"
+  },
+  {
+   "disabledRegisterValue": null,
+   "exclusiveVisibilityCondition": null,
+   "registerId": 2166,
+   "registerName": "REG_OPER_TIME_HOT_WATER",
+   "registerVisibilityCondition": "({REG_OPER_TIME_HOT_WATER} > 0) AND ({REG_OPER_TIME_HOT_WATER} > 0 AND {REG_OPER_TIME_HOT_WATER} < 65535)"
+  },
+  {
+   "disabledRegisterValue": null,
+   "exclusiveVisibilityCondition": null,
+   "registerId": 2167,
+   "registerName": "REG_OPER_TIME_IMM1",
+   "registerVisibilityCondition": "({REG_OPER_TIME_IMM1} > 0) AND ({REG_OPER_TIME_IMM1} > 0)"
+  },
+  {
+   "disabledRegisterValue": null,
+   "exclusiveVisibilityCondition": null,
+   "registerId": 2168,
+   "registerName": "REG_OPER_TIME_IMM2",
+   "registerVisibilityCondition": "({REG_OPER_TIME_IMM2} > 0) AND ({REG_OPER_TIME_IMM2} > 0)"
+  },
+  {
+   "disabledRegisterValue": null,
+   "exclusiveVisibilityCondition": null,
+   "registerId": 2169,
+   "registerName": "REG_OPER_TIME_IMM3",
+   "registerVisibilityCondition": "({REG_OPER_TIME_IMM3} > 0) AND ({REG_OPER_TIME_IMM3} > 0)"
+  },
+  {
+   "disabledRegisterValue": 200,
+   "exclusiveVisibilityCondition": "{REG_HEATUMP_MODEL} =60 OR {REG_HEATUMP_MODEL} =61 OR {REG_HEATUMP_MODEL} =80 OR {REG_HEATUMP_MODEL} =81 OR {REG_HEATUMP_MODEL} =82",
+   "registerId": 1359,
+   "registerName": "REG_DESIRED_COOLING_LINE",
+   "registerVisibilityCondition": null
+  },
+  {
+   "disabledRegisterValue": 0,
+   "exclusiveVisibilityCondition": "({REG_HEATUMP_MODEL} =60 OR {REG_HEATUMP_MODEL} =61 OR {REG_HEATUMP_MODEL} =80 OR {REG_HEATUMP_MODEL} =81 OR {REG_HEATUMP_MODEL} =82) AND {REG_HEATUMP_MODEL} <> 120",
+   "registerId": 2171,
+   "registerName": "REG_PASSIVE_COOLING",
+   "registerVisibilityCondition": "({REG_PASSIVE_COOLING} > 0)"
+  }
+ ]
+}

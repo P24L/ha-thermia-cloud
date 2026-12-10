@@ -125,3 +125,20 @@ async def test_read_only_mode_blocks_the_water_heater(hass: HomeAssistant, api: 
             "water_heater", "turn_off", {"entity_id": eid}, blocking=True
         )
     assert api.writes == []
+
+
+async def test_without_a_mode_register_it_shows_on_instead_of_unknown(
+    hass: HomeAssistant, api: FakeApi
+) -> None:
+    api.hide_ids = {MODE_ID}
+    await setup(hass)
+    eid, state = heater(hass)
+    assert state.state == "on"
+    assert state.attributes["operation_list"] == ["off", "on"]
+    await hass.services.async_call(
+        "water_heater",
+        "set_operation_mode",
+        {"entity_id": eid, "operation_mode": "off"},
+        blocking=True,
+    )
+    assert api.writes[-1] == (STATUS_ID, 0)

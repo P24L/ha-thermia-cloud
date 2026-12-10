@@ -1,0 +1,23 @@
+[
+ {
+  "falseText": null,
+  "groupId": 6,
+  "groupName": "REG_GROUP_COOLING",
+  "isInvisible": false,
+  "isReadOnly": false,
+  "maxValue": 25.0,
+  "minValue": 18.0,
+  "modifier": 0,
+  "presentation": "Slider",
+  "registerId": 115719,
+  "registerIndex": 879,
+  "registerName": "REG_DESIRED_COOLING_SUPPLY",
+  "registerValue": 18.0,
+  "step": 1.0,
+  "stringRegisterValue": null,
+  "timeStamp": "2025-09-07T10:05:27.056000",
+  "trueText": null,
+  "unit": "DegreeCelsius",
+  "valueNames": []
+ }
+]

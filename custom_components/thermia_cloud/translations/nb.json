@@ -188,7 +188,8 @@
         "state": {
           "comfort": "Komfort",
           "economy": "Økonomi",
-          "away": "Borte"
+          "away": "Borte",
+          "normal": "Normal"
         }
       },
       "circuit_mode": {
@@ -244,7 +245,9 @@
           "off": "Av",
           "comfort": "Komfort",
           "economy": "Økonomi",
-          "away": "Borte"
+          "away": "Borte",
+          "normal": "Normal",
+          "on": "På"
         }
       }
     }

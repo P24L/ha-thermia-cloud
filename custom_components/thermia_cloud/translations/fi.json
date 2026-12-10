@@ -188,7 +188,8 @@
         "state": {
           "comfort": "Mukavuus",
           "economy": "Säästö",
-          "away": "Poissa"
+          "away": "Poissa",
+          "normal": "Normaali"
         }
       },
       "circuit_mode": {
@@ -244,7 +245,9 @@
           "off": "Pois",
           "comfort": "Mukavuus",
           "economy": "Säästö",
-          "away": "Poissa"
+          "away": "Poissa",
+          "normal": "Normaali",
+          "on": "Päällä"
         }
       }
     }
