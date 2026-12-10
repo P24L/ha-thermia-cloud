@@ -130,7 +130,7 @@ Related: `DECISIONS.md` · `ARCHITECTURE.md` · `API-NOTES.md` · `CATALOG.md` �
 - [x] P9.3 🔒 Public-repo polish: social preview image, final topics, issue templates live, CI green *(CI is green; social preview image still to do)*
 - [x] P9.4 `v0.1.0` as a regular GitHub release (beta in the notes; the Marketplace hides pre-releases by default); manifest version matches the tag *(2026-11-18: v0.1.0 published as a regular (non-pre-release) GitHub release, beta in the notes)*
 - [ ] P9.5 🔒 Install on the maintainer's HA via Marketplace *Add from link* (no restart expected); update path tested with `v0.1.1`
-- [ ] P9.6 🔒 Announce — later, after a week of production observation: courtesy post to upstream only (decided 2026-11-18: no HA forum thread)
+- [x] P9.6 🔒 Announce — later, after a week of production observation: courtesy post to upstream only (decided 2026-11-18: no HA forum thread) *(2026-12-10: reply in upstream discussion #161 about hot water start / stop, v0.3.0; write verified on the maintainer's iTec)*
 - [ ] P9.7 Collect community diagnostics → fixtures → catalog entries (issue label `new-model`)
 - [ ] P9.8 `v1.0.0` when bronze+ is green, ≥ 2 other users confirmed, no open data-loss/auth bugs
 - [-] P9.9 PR to `hacs/default` — decided 2026-11-18 not to do it (the integration is installed via *Add from link*; review takes months). Requirements are met if that changes: see `RELEASE.md` §5
