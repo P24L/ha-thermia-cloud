@@ -132,7 +132,7 @@ Related: `DECISIONS.md` · `ARCHITECTURE.md` · `API-NOTES.md` · `CATALOG.md` �
 - [ ] P9.5 🔒 Install on the maintainer's HA via Marketplace *Add from link* (no restart expected); update path tested with `v0.1.1`
 - [x] P9.6 🔒 Announce — later, after a week of production observation: courtesy post to upstream only (decided 2026-11-18: no HA forum thread) *(2026-12-10: reply in upstream discussion #161 about hot water start / stop, v0.3.0; write verified on the maintainer's iTec)*
 - [ ] P9.7 Collect community diagnostics → fixtures → catalog entries (issue label `new-model`)
-- [ ] P9.8 `v1.0.0` when bronze+ is green, ≥ 2 other users confirmed, no open data-loss/auth bugs
+- [ ] P9.8 `v1.0.0` when bronze+ is green, ≥ 2 other users confirmed, no open data-loss/auth bugs *(2026-12-10: 1 of 2 users confirmed — Calibra Cool owner: reading and writing hot water start / stop works, upstream discussion #161)*
 - [-] P9.9 PR to `hacs/default` — decided 2026-11-18 not to do it (the integration is installed via *Add from link*; review takes months). Requirements are met if that changes: see `RELEASE.md` §5
 
 ## Phase 10 — Later / stretch
