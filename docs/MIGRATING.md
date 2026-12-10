@@ -52,7 +52,13 @@ Entity ids depend on your language and area; look yours up under *Settings → D
 
 Rollback at any step: turn the new automation off and the `_old` copy on. Removing Thermia Cloud does not touch the old integration.
 
+## Keeping the history
+
+Long-term statistics are tied to the entity id. If you want your graphs to continue, remove the old integration (after a backup) and **then** rename the matching Thermia Cloud sensors to the old entity ids, right away. Home Assistant logs *"already in use"* messages for each one; that is expected, the old data stays and new values are appended. Do this only for sensors with the same unit and meaning, and update dashboards that used the new ids.
+
 ## Several circuits from one slider
+
+> Do not put `initial_state: false` in an automation you intend to keep: it switches it off again at every Home Assistant restart.
 
 If one `input_number` drives the heating curve of the main circuit and a mixing circuit, a plain automation does it:
 
