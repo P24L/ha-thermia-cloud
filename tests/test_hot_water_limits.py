@@ -130,3 +130,25 @@ async def test_the_old_disabled_read_only_sensor_is_removed(hass: HomeAssistant)
     await setup(hass, entry)
     assert registry.async_get(old.entity_id) is None
     assert number(hass, 1053)[1] is not None
+
+
+async def test_installed_with_hot_water_off_they_appear_after_it_is_switched_on(
+    hass: HomeAssistant, api: FakeApi
+) -> None:
+    """No restart and no button: the unknown ids in a polled group trigger a rediscovery."""
+    unknown = register(990003, 1999, "REG_SOME_FUTURE_HOT_WATER_SETTING", 1.0, 0.0, 9.0)
+    api.extra_hot_water = []  # hot water off: the cloud does not send them
+    await setup(hass, entry_for(hass))
+    registry = er.async_get(hass)
+    assert registry.async_get_entity_id("number", DOMAIN, f"{INSTALLATION_ID}_1053") is None
+
+    api.extra_hot_water = [START, STOP, unknown]
+    async_fire_time_changed(hass, dt_util.utcnow() + timedelta(seconds=61))
+    await hass.async_block_till_done()
+
+    assert number(hass, 1053)[1].state == "43.0"
+    assert number(hass, 1060)[1].state == "50.0"
+    # a name the catalog does not know is offered too, but disabled
+    entity_id = registry.async_get_entity_id("number", DOMAIN, f"{INSTALLATION_ID}_1999")
+    assert entity_id
+    assert registry.async_get(entity_id).disabled_by is er.RegistryEntryDisabler.INTEGRATION
