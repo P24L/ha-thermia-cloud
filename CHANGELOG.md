@@ -2,6 +2,11 @@
 
 All notable changes are documented here. Format: [Keep a Changelog](https://keepachangelog.com/), versioning: [SemVer](https://semver.org/).
 
+## [0.3.2] - 2026-12-10
+
+### Added
+- A *Repairs* notice when a heat pump offers settings the integration does not know yet, with a link to report them (so new models get support). It can be ignored.
+
 ## [0.3.1] - 2026-12-10
 
 Thanks to the first Calibra owner for the diagnostics.

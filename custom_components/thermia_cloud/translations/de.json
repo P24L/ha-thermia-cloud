@@ -420,6 +420,10 @@
     "discovery_empty": {
       "title": "Die Thermia-Cloud hat keine Register geliefert",
       "description": "Für diese Wärmepumpe wurde kein Register gefunden. Prüfe, ob sie in der Thermia-App online ist, und drücke dann *Register neu erkennen*."
+    },
+    "unknown_settings": {
+      "title": "Neue Wärmepumpen-Einstellungen gefunden",
+      "description": "Ihre Wärmepumpe bietet Einstellungen, die diese Integration noch nicht kennt: {registers}. Sie werden als deaktivierte Entitäten angelegt (Service-Einstellungen nur lesend). Damit sie vollständig unterstützt werden, erstellen Sie ein Issue und hängen Sie die Diagnosedatei an (Geräteseite → *Diagnose herunterladen*). Wählen Sie *Ignorieren*, wenn Sie sie nicht brauchen."
     }
   }
 }

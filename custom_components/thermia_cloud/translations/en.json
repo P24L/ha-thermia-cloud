@@ -420,6 +420,10 @@
     "discovery_empty": {
       "title": "The Thermia cloud returned no registers",
       "description": "No register was found for this heat pump. Check that it is online in the Thermia app, then press *Rediscover registers*."
+    },
+    "unknown_settings": {
+      "title": "New heat pump settings found",
+      "description": "Your heat pump offers settings this integration does not know yet: {registers}. They are added as disabled entities (service settings are read-only). To get them supported properly, open an issue and attach the diagnostics download (device page → *Download diagnostics*). Choose *Ignore* if you do not need them."
     }
   }
 }

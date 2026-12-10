@@ -420,6 +420,10 @@
     "discovery_empty": {
       "title": "Le cloud Thermia n'a renvoyé aucun registre",
       "description": "Aucun registre n'a été trouvé pour cette pompe à chaleur. Vérifiez qu'elle est en ligne dans l'application Thermia, puis appuyez sur *Redécouvrir les registres*."
+    },
+    "unknown_settings": {
+      "title": "Nouveaux réglages de la pompe à chaleur",
+      "description": "Votre pompe à chaleur propose des réglages que l'intégration ne connaît pas encore : {registers}. Ils sont ajoutés comme entités désactivées (les réglages de service sont en lecture seule). Pour qu'ils soient pris en charge, ouvrez un ticket et joignez le fichier de diagnostic (page de l'appareil → *Télécharger les diagnostics*). Choisissez *Ignorer* si vous n'en avez pas besoin."
     }
   }
 }

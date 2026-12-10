@@ -7,6 +7,7 @@ import pytest
 from homeassistant.core import HomeAssistant
 from homeassistant.exceptions import HomeAssistantError, ServiceValidationError
 from homeassistant.helpers import entity_registry as er
+from homeassistant.helpers import issue_registry as ir
 from homeassistant.util import dt as dt_util
 from pytest_homeassistant_custom_component.common import MockConfigEntry, async_fire_time_changed
 
@@ -152,3 +153,26 @@ async def test_installed_with_hot_water_off_they_appear_after_it_is_switched_on(
     entity_id = registry.async_get_entity_id("number", DOMAIN, f"{INSTALLATION_ID}_1999")
     assert entity_id
     assert registry.async_get(entity_id).disabled_by is er.RegistryEntryDisabler.INTEGRATION
+
+
+async def test_unknown_settings_raise_a_repair_notice(hass: HomeAssistant, api: FakeApi) -> None:
+    api.extra_hot_water = [
+        START,  # known: not reported
+        register(990004, 1998, "REG_SER_SOMETHING_NEW", 1.0, 0.0, 9.0),
+    ]
+    entry = entry_for(hass)
+    await setup(hass, entry)
+    issue = ir.async_get(hass).async_get_issue(
+        DOMAIN, f"unknown_settings_{entry.entry_id}_{INSTALLATION_ID}"
+    )
+    assert issue is not None
+    assert issue.translation_placeholders == {"registers": "REG_SER_SOMETHING_NEW"}
+    assert issue.learn_more_url and "new-model" in issue.learn_more_url
+
+
+async def test_a_fully_known_pump_gets_no_notice(hass: HomeAssistant) -> None:
+    entry = entry_for(hass)
+    await setup(hass, entry)
+    assert not ir.async_get(hass).async_get_issue(
+        DOMAIN, f"unknown_settings_{entry.entry_id}_{INSTALLATION_ID}"
+    )

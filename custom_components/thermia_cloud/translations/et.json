@@ -420,6 +420,10 @@
     "discovery_empty": {
       "title": "Thermia pilv ei tagastanud ühtegi registrit",
       "description": "Selle soojuspumba kohta ei leitud ühtegi registrit. Kontrolli, et see on Thermia rakenduses võrgus, seejärel vajuta *Tuvasta registrid uuesti*."
+    },
+    "unknown_settings": {
+      "title": "Leiti uued soojuspumba seaded",
+      "description": "Teie soojuspumbal on seadeid, mida integratsioon veel ei tunne: {registers}. Need lisatakse keelatud olemitena (hooldusseaded on ainult lugemiseks). Täieliku toe saamiseks looge probleemiteade ja lisage allalaaditud diagnostika (seadme leht → *Laadi alla diagnostika*). Kui te neid ei vaja, valige *Eira*."
     }
   }
 }

@@ -420,6 +420,10 @@
     "discovery_empty": {
       "title": "Oblak Thermia ni vrnil nobenega registra",
       "description": "Za to toplotno črpalko ni bil najden noben register. Preverite, ali je povezana v aplikaciji Thermia, nato pritisnite *Ponovno odkrij registre*."
+    },
+    "unknown_settings": {
+      "title": "Najdene nove nastavitve toplotne črpalke",
+      "description": "Vaša toplotna črpalka ponuja nastavitve, ki jih integracija še ne pozna: {registers}. Dodane so kot onemogočene entitete (servisne nastavitve samo za branje). Za polno podporo odprite zadevo in priložite preneseno diagnostiko (stran naprave → *Prenesi diagnostiko*). Če jih ne potrebujete, izberite *Prezri*."
     }
   }
 }

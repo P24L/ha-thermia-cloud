@@ -420,6 +420,10 @@
     "discovery_empty": {
       "title": "La nube de Thermia no devolvió ningún registro",
       "description": "No se encontró ningún registro para esta bomba de calor. Comprueba que está en línea en la aplicación de Thermia y pulsa *Redescubrir registros*."
+    },
+    "unknown_settings": {
+      "title": "Nuevos ajustes de la bomba de calor",
+      "description": "Su bomba de calor ofrece ajustes que la integración aún no conoce: {registers}. Se añaden como entidades desactivadas (los ajustes de servicio son de solo lectura). Para que se admitan correctamente, abra una incidencia y adjunte los diagnósticos descargados (página del dispositivo → *Descargar diagnósticos*). Elija *Ignorar* si no los necesita."
     }
   }
 }

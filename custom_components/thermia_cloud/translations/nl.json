@@ -420,6 +420,10 @@
     "discovery_empty": {
       "title": "De Thermia-cloud heeft geen registers teruggegeven",
       "description": "Er is geen register gevonden voor deze warmtepomp. Controleer of hij online is in de Thermia-app en druk dan op *Registers opnieuw detecteren*."
+    },
+    "unknown_settings": {
+      "title": "Nieuwe warmtepompinstellingen gevonden",
+      "description": "Uw warmtepomp biedt instellingen die deze integratie nog niet kent: {registers}. Ze worden als uitgeschakelde entiteiten toegevoegd (service-instellingen alleen-lezen). Open voor volledige ondersteuning een issue en voeg de gedownloade diagnostiek toe (apparaatpagina → *Diagnostiek downloaden*). Kies *Negeren* als u ze niet nodig hebt."
     }
   }
 }

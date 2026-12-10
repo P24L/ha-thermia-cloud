@@ -420,6 +420,10 @@
     "discovery_empty": {
       "title": "Thermia-molnet returnerade inga register",
       "description": "Inga register hittades för den här värmepumpen. Kontrollera att den är online i Thermia-appen och tryck sedan på *Sök register igen*."
+    },
+    "unknown_settings": {
+      "title": "Nya värmepumpsinställningar hittade",
+      "description": "Din värmepump har inställningar som integrationen inte känner till än: {registers}. De läggs till som inaktiverade entiteter (serviceinställningar kan bara läsas). För att få stöd för dem, skapa ett ärende och bifoga diagnostikfilen (enhetssidan → *Ladda ner diagnostik*). Välj *Ignorera* om du inte behöver dem."
     }
   }
 }

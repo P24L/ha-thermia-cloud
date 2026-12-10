@@ -420,6 +420,10 @@
     "discovery_empty": {
       "title": "Thermia-pilvi ei palauttanut rekistereitä",
       "description": "Tälle lämpöpumpulle ei löytynyt rekistereitä. Tarkista, että se on verkossa Thermia-sovelluksessa, ja paina sitten *Etsi rekisterit uudelleen*."
+    },
+    "unknown_settings": {
+      "title": "Uusia lämpöpumpun asetuksia löytyi",
+      "description": "Lämpöpumpussasi on asetuksia, joita integraatio ei vielä tunne: {registers}. Ne lisätään käytöstä poistettuina entiteetteinä (huoltoasetukset ovat vain luku -tilassa). Jotta ne saadaan tuetuiksi, avaa tiketti ja liitä ladattu diagnostiikka (laitesivu → *Lataa diagnostiikka*). Valitse *Ohita*, jos et tarvitse niitä."
     }
   }
 }

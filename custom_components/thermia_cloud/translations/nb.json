@@ -420,6 +420,10 @@
     "discovery_empty": {
       "title": "Thermia-skyen returnerte ingen registre",
       "description": "Ingen registre ble funnet for denne varmepumpen. Sjekk at den er pålogget i Thermia-appen, og trykk deretter på *Finn registre på nytt*."
+    },
+    "unknown_settings": {
+      "title": "Nye innstillinger på varmepumpen funnet",
+      "description": "Varmepumpen din har innstillinger integrasjonen ikke kjenner ennå: {registers}. De legges til som deaktiverte entiteter (serviceinnstillinger kan bare leses). For å få dem støttet, opprett en sak og legg ved diagnostikkfilen (enhetssiden → *Last ned diagnostikk*). Velg *Ignorer* hvis du ikke trenger dem."
     }
   }
 }

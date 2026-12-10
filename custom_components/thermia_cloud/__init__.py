@@ -64,7 +64,7 @@ from .const import (
 from .coordinator import ThermiaCoordinator
 from .discovery import Discovery, discover, merge_remembered
 from .entity import device_identifier
-from .repairs import sync_discovery_empty, sync_policy_acceptance
+from .repairs import sync_discovery_empty, sync_policy_acceptance, sync_unknown_settings
 from .services import async_register_services
 
 _LOGGER = logging.getLogger(__name__)
@@ -301,6 +301,9 @@ async def _build_installation(
         lambda p: labels.label(p.label_key, p.translation_key),
         lambda p: labels.label(p.group_name),
     )
+    sync_unknown_settings(
+        hass, entry.entry_id, installation.id, _unknown_settings(catalog, discovery, plan.entities)
+    )
     _enable_integration_disabled(hass, installation.id, plan.entities)
     _remove_replaced_entities(hass, installation.id, plan.entities)
     coordinator.set_plans(plan.entities, _needed_groups(hass, plan.entities, discovery))
@@ -425,6 +428,20 @@ async def _has_indoor_sensor(api: ThermiaApi, installation_id: int) -> bool | No
 
 def installation_owns(discovery: Discovery, register_id: int) -> bool:
     return any(spec.register_id == register_id for spec in discovery.all_specs)
+
+
+def _unknown_settings(
+    catalog: Catalog, discovery: Discovery, plans: tuple[EntityPlan, ...]
+) -> list[str]:
+    """Names of registers the cloud lets us change that the catalog does not know."""
+    planned = {plan.register_id for plan in plans}
+    return [
+        spec.name
+        for spec in discovery.all_specs
+        if spec.register_id in planned
+        and not spec.is_read_only
+        and catalog.lookup(spec.group_name, spec.name) is None
+    ]
 
 
 def _enable_integration_disabled(

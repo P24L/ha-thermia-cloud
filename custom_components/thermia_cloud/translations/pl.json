@@ -420,6 +420,10 @@
     "discovery_empty": {
       "title": "Chmura Thermia nie zwróciła żadnych rejestrów",
       "description": "Nie znaleziono żadnego rejestru dla tej pompy ciepła. Sprawdź, czy jest online w aplikacji Thermia, a następnie naciśnij *Wykryj rejestry ponownie*."
+    },
+    "unknown_settings": {
+      "title": "Znaleziono nowe ustawienia pompy ciepła",
+      "description": "Pompa ciepła udostępnia ustawienia, których integracja jeszcze nie zna: {registers}. Zostały dodane jako wyłączone encje (ustawienia serwisowe tylko do odczytu). Aby zostały w pełni obsłużone, załóż zgłoszenie i dołącz pobraną diagnostykę (strona urządzenia → *Pobierz diagnostykę*). Wybierz *Ignoruj*, jeśli ich nie potrzebujesz."
     }
   }
 }

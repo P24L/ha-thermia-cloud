@@ -7,9 +7,17 @@ from homeassistant.helpers import issue_registry as ir
 
 from .const import DOMAIN
 
+NEW_MODEL_URL = "https://github.com/P24L/ha-thermia-cloud/issues/new?template=new-model.yml"
+
 
 def _create(
-    hass: HomeAssistant, issue_id: str, key: str, severity: ir.IssueSeverity, **placeholders: str
+    hass: HomeAssistant,
+    issue_id: str,
+    key: str,
+    severity: ir.IssueSeverity,
+    *,
+    learn_more_url: str | None = None,
+    **placeholders: str,
 ) -> None:
     ir.async_create_issue(
         hass,
@@ -17,6 +25,7 @@ def _create(
         issue_id,
         is_fixable=False,
         severity=severity,
+        learn_more_url=learn_more_url,
         translation_key=key,
         translation_placeholders=placeholders,
     )
@@ -54,6 +63,24 @@ def sync_vanished(
             "register_vanished",
             ir.IssueSeverity.WARNING,
             registers=", ".join(sorted(set(long_missing))),
+        )
+    else:
+        ir.async_delete_issue(hass, DOMAIN, issue_id)
+
+
+def sync_unknown_settings(
+    hass: HomeAssistant, entry_id: str, installation_id: int, unknown: list[str]
+) -> None:
+    """Settings of this model the integration has no entry for: ask the owner to report them."""
+    issue_id = f"unknown_settings_{entry_id}_{installation_id}"
+    if unknown:
+        _create(
+            hass,
+            issue_id,
+            "unknown_settings",
+            ir.IssueSeverity.WARNING,
+            learn_more_url=NEW_MODEL_URL,
+            registers=", ".join(sorted(set(unknown))),
         )
     else:
         ir.async_delete_issue(hass, DOMAIN, issue_id)

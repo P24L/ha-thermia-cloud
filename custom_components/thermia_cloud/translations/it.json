@@ -420,6 +420,10 @@
     "discovery_empty": {
       "title": "Il cloud Thermia non ha restituito alcun registro",
       "description": "Nessun registro trovato per questa pompa di calore. Verifica che sia online nell'app Thermia, poi premi *Rileva di nuovo i registri*."
+    },
+    "unknown_settings": {
+      "title": "Trovate nuove impostazioni della pompa di calore",
+      "description": "La pompa di calore offre impostazioni che l'integrazione non conosce ancora: {registers}. Vengono aggiunte come entità disattivate (le impostazioni di servizio sono in sola lettura). Per supportarle, apri una segnalazione e allega la diagnostica scaricata (pagina del dispositivo → *Scarica diagnostica*). Scegli *Ignora* se non ti servono."
     }
   }
 }

@@ -420,6 +420,10 @@
     "discovery_empty": {
       "title": "Cloud Thermia nevrátil žádné registry",
       "description": "Pro toto čerpadlo nebyl nalezen žádný registr. Zkontrolujte, že je v aplikaci Thermia online, a stiskněte *Znovu vyhledat registry*."
+    },
+    "unknown_settings": {
+      "title": "Nalezena nová nastavení tepelného čerpadla",
+      "description": "Vaše čerpadlo nabízí nastavení, která integrace zatím nezná: {registers}. Jsou přidána jako zakázané entity (servisní nastavení jen ke čtení). Aby byla plně podporována, založte hlášení a přiložte stažené diagnostické údaje (stránka zařízení → *Stáhnout diagnostiku*). Pokud je nepotřebujete, zvolte *Ignorovat*."
     }
   }
 }
