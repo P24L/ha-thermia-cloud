@@ -74,6 +74,12 @@
       },
       "hot_water_boost_interval": {
         "default": "mdi:calendar-clock"
+      },
+      "hot_water_start": {
+        "default": "mdi:thermometer-chevron-up"
+      },
+      "hot_water_stop": {
+        "default": "mdi:thermometer-check"
       }
     },
     "select": {

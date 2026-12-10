@@ -156,6 +156,12 @@
       },
       "hot_water_boost_interval": {
         "name": "Interwał podwyższonego grzania CWU (dni)"
+      },
+      "hot_water_start": {
+        "name": "CWU – start"
+      },
+      "hot_water_stop": {
+        "name": "CWU – stop"
       }
     },
     "switch": {

@@ -156,6 +156,12 @@
       },
       "hot_water_boost_interval": {
         "name": "Intervall förhöjd varmvattentemperatur (dagar)"
+      },
+      "hot_water_start": {
+        "name": "Varmvatten – start"
+      },
+      "hot_water_stop": {
+        "name": "Varmvatten – stopp"
       }
     },
     "switch": {

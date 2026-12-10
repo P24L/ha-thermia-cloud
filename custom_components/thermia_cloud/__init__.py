@@ -302,6 +302,7 @@ async def _build_installation(
         lambda p: labels.label(p.group_name),
     )
     _enable_integration_disabled(hass, installation.id, plan.entities)
+    _remove_replaced_entities(hass, installation.id, plan.entities)
     coordinator.set_plans(plan.entities, _needed_groups(hass, plan.entities, discovery))
     _register_devices(device_registry, entry, installation, catalog, plan.entities, labels)
     return InstallationRuntime(
@@ -445,6 +446,27 @@ def _enable_integration_disabled(
         entity = registry.async_get(entity_id) if entity_id else None
         if entity is not None and entity.disabled_by is er.RegistryEntryDisabler.INTEGRATION:
             registry.async_update_entity(entity_id, disabled_by=None)
+
+
+def _remove_replaced_entities(
+    hass: HomeAssistant, installation_id: int, plans: tuple[EntityPlan, ...]
+) -> None:
+    """Drop the disabled leftover of a register that moved to another platform.
+
+    A catalog entry can turn what used to be a generic, disabled entity (for example a read-only
+    sensor) into a number. Only entries the integration itself disabled are removed.
+    """
+    registry = er.async_get(hass)
+    for plan in plans:
+        for platform in ("sensor", "binary_sensor", "number", "select", "switch"):
+            if platform == plan.platform:
+                continue
+            entity_id = registry.async_get_entity_id(
+                platform, DOMAIN, f"{installation_id}_{plan.key}"
+            )
+            entity = registry.async_get(entity_id) if entity_id else None
+            if entity is not None and entity.disabled_by is er.RegistryEntryDisabler.INTEGRATION:
+                registry.async_remove(entity.entity_id)
 
 
 def _needed_groups(

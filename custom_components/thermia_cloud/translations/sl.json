@@ -156,6 +156,12 @@
       },
       "hot_water_boost_interval": {
         "name": "Interval povečanega ogrevanja tople vode (dnevi)"
+      },
+      "hot_water_start": {
+        "name": "Topla voda – vklop"
+      },
+      "hot_water_stop": {
+        "name": "Topla voda – izklop"
       }
     },
     "switch": {

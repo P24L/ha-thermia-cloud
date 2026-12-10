@@ -55,6 +55,7 @@ class FakeApi:
         self.extra: list[
             dict[str, Any]
         ] = []  # extra raw registers appended to the temperatures group
+        self.extra_hot_water: list[dict[str, Any]] = []  # same, for the hot water group
 
     def _check(self, name: str) -> None:
         self.calls.append(name)
@@ -104,6 +105,8 @@ class FakeApi:
         raw: list[dict[str, Any]] = json.loads(source.read_text())
         if group_name == "REG_GROUP_TEMPERATURES":
             raw = [*raw, *self.extra]
+        if group_name == "REG_GROUP_HOT_WATER":
+            raw = [*raw, *self.extra_hot_water]
         out = []
         for item in raw:
             if item["registerName"] in self.hide or item["registerId"] in self.hide_ids:

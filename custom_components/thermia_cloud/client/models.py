@@ -164,6 +164,9 @@ class RegisterValue:
     value: float | None
     string_value: str | None
     timestamp: datetime | None  # naive, see parse_timestamp
+    # current limits: the cloud may move them while running (hot water start / stop)
+    min_value: float | None = None
+    max_value: float | None = None
 
     @classmethod
     def from_json(cls, d: Mapping[str, Any]) -> RegisterValue:
@@ -172,6 +175,8 @@ class RegisterValue:
             value=d.get("registerValue"),
             string_value=d.get("stringRegisterValue"),
             timestamp=parse_timestamp(d.get("timeStamp")),
+            min_value=d.get("minValue"),
+            max_value=d.get("maxValue"),
         )
 
 

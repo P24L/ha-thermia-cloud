@@ -156,6 +156,12 @@
       },
       "hot_water_boost_interval": {
         "name": "Intervalle de chauffe ECS renforcée (jours)"
+      },
+      "hot_water_start": {
+        "name": "ECS – démarrage"
+      },
+      "hot_water_stop": {
+        "name": "ECS – arrêt"
       }
     },
     "switch": {

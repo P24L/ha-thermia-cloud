@@ -156,6 +156,12 @@
       },
       "hot_water_boost_interval": {
         "name": "Interval verhoogde warmwaterverwarming (dagen)"
+      },
+      "hot_water_start": {
+        "name": "Warm water – start"
+      },
+      "hot_water_stop": {
+        "name": "Warm water – stop"
       }
     },
     "switch": {

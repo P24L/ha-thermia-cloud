@@ -2,6 +2,8 @@
 
 from __future__ import annotations
 
+from dataclasses import replace
+
 from homeassistant.exceptions import HomeAssistantError
 
 from .catalog.planner import effective_risk
@@ -43,6 +45,11 @@ async def async_write_register(
         is Risk.SERVICE
     ):
         raise _error("service_register", register=spec.name)
+    # validate against the limits the cloud reports now, not the ones seen at discovery
+    live = coordinator.data.values.get(register_id) if coordinator.data else None
+    if live is not None and live.min_value is not None and live.max_value is not None:
+        spec = replace(spec, min_value=live.min_value, max_value=live.max_value)
+
     api = coordinator.api
     try:
         sent = await api.write_register(coordinator.installation.id, spec, value)

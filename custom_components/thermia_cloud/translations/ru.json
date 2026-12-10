@@ -156,6 +156,12 @@
       },
       "hot_water_boost_interval": {
         "name": "Интервал усиленного нагрева ГВС (дни)"
+      },
+      "hot_water_start": {
+        "name": "Горячая вода – пуск"
+      },
+      "hot_water_stop": {
+        "name": "Горячая вода – останов"
       }
     },
     "switch": {

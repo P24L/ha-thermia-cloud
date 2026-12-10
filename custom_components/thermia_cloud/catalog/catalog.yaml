@@ -127,6 +127,24 @@ registers:
     device_class: temperature
     state_class: measurement
     default_enabled: true
+  # start/stop temperature, ordinary user settings in the Thermia app since December 2026; only
+  # returned while hot water is on. START carries the REG_SER_ prefix but is not installer-only.
+  REG_SER_HOT_WATER_START:
+    kind: number
+    unit: "°C"
+    device_class: temperature
+    risk: none
+    translation_key: hot_water_start
+    default_enabled: true
+    state_dependent: true
+  REG_HOT_WATER_STATUS_STOP:
+    kind: number
+    unit: "°C"
+    device_class: temperature
+    risk: none
+    translation_key: hot_water_stop
+    default_enabled: true
+    state_dependent: true
   REG_SER_HOT_WATER_TOPH_INTER:  # REG_SER_* defaults to risk "service"; this one is harmless
     kind: number
     unit: d

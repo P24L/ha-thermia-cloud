@@ -156,6 +156,12 @@
       },
       "hot_water_boost_interval": {
         "name": "Intervalo de calentamiento reforzado de ACS (días)"
+      },
+      "hot_water_start": {
+        "name": "Agua caliente – inicio"
+      },
+      "hot_water_stop": {
+        "name": "Agua caliente – parada"
       }
     },
     "switch": {

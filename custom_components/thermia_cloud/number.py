@@ -28,12 +28,25 @@ class ThermiaNumber(ThermiaEntity, NumberEntity):
     def __init__(self, coordinator, plan, name) -> None:  # type: ignore[no-untyped-def]
         super().__init__(coordinator, plan, name)
         assert plan.min_value is not None and plan.max_value is not None
-        self._attr_native_min_value = plan.min_value
-        self._attr_native_max_value = plan.max_value
         self._attr_native_step = plan.step or 1.0
         self._attr_native_unit_of_measurement = plan.unit
         self._attr_device_class = plan.device_class
         self._attr_mode = NumberMode.SLIDER if plan.number_mode == "slider" else NumberMode.BOX
+
+    @property
+    def native_min_value(self) -> float:
+        return self._limit("min_value")
+
+    @property
+    def native_max_value(self) -> float:
+        return self._limit("max_value")
+
+    def _limit(self, name: str) -> float:
+        """The limit the cloud reports now; the one seen at discovery while it reports none."""
+        data = self.coordinator.data
+        live = data.values.get(self.plan.register_id) if data else None
+        value = getattr(live, name, None)
+        return float(value if value is not None else getattr(self.plan, name))
 
     @property
     def native_value(self) -> float | None:

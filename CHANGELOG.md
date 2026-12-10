@@ -2,6 +2,15 @@
 
 All notable changes are documented here. Format: [Keep a Changelog](https://keepachangelog.com/), versioning: [SemVer](https://semver.org/).
 
+## [0.3.0] - 2026-12-10
+
+### Added
+- **Hot water start and stop temperature** as adjustable numbers, matching the *Start* / *Stop* sliders Thermia added to its app. The cloud only reports them while hot water is on; the entities are unavailable otherwise.
+
+### Changed
+- Number limits follow what the cloud reports on every update (not only at discovery), and writes are validated against them.
+- A disabled leftover entity is removed when its register moves to another platform.
+
 ## [0.2.4] - 2026-11-27
 
 ### Fixed
